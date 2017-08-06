@@ -1,3 +1,8 @@
+---
+Wiki说明：
+   - WiKi主要是文档学习总结和英文文档翻译文稿
+---
+
 #### Cause it's a bittersweet symphony this life
 人生就如同一首苦乐参半的交响乐
 #### Trying to make ends meet, you're a slave to the money then you die
