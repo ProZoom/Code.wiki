@@ -1,7 +1,7 @@
 ---
 Wiki说明：
    - WiKi主要是文档学习总结和英文文档翻译文稿
-
+   - Code里的博客主要是工作开发中的总结以及知识纪录
 ---
 
 #### Cause it's a bittersweet symphony this life
