@@ -1,9 +1,1 @@
-### Kotlin
-  * [Kotlin基础](https://github.com/ProZoom/Blog/wiki/Kotlin)
-### Android
-  * [Android样式]()
-  * [Android编程]()
-### Python
-  * [Python基础]()
-### TensorFlow
-  * [TensorFlow基础]()
+### * [Kotlin](https://github.com/ProZoom/Blog/wiki/Kotlin)
