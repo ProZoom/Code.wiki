@@ -236,3 +236,146 @@ fruits
 .forEach { println(it) }
 ```
 
+## 习惯用法
+
+### 函数的默认参数
+
+```kotlin
+fun foo(a: Int = 0, b: String = ""){ 
+	…… 
+}
+```
+
+### list过滤
+
+```kotlin
+val positives = list.filter { x -> x > 0 }
+```
+or
+```kotlin
+val positives = list.filter { it > 0 }
+```
+### String内插
+
+```kotlin
+val name="ProZoom"
+println("Name $name")
+```
+
+### 遍历map/pair型list
+```kotlin
+for ((k, v) in map) {
+    println("$k -> $v")
+}
+```
+k、v 可以改成任意名字。
+
+### 使用区间(range)
+
+```kotlin
+for (i in 1..100) { …… }  // 闭区间：包含 100
+for (i in 1 until 100) { …… } // 半开区间：不包含 100
+for (x in 2..10 step 2) { …… }
+for (x in 10 downTo 1) { …… }
+if (x in 1..10) { …… }
+```
+
+### 只读 list
+```kotlin
+val list = listOf("a", "b", "c")
+```
+
+### 只读 map
+
+```kotlin
+val map = mapOf("a" to 1, "b" to 2, "c" to 3)
+
+```
+
+### 访问 map
+
+```kotlin
+println(map["key"])
+map["key"] = value
+```
+
+### 延迟属性
+ 
+```kotlin
+val p: String by lazy {
+    // 计算该字符串
+}
+```
+
+### 扩展函数
+ 
+```kotlin
+fun String.spaceToCamelCase() { …… }
+
+"Convert this to camelcase".spaceToCamelCase()
+
+```
+
+### 创建单例
+ 
+```kotlin
+object Resource {
+    val name = "Name"
+}
+
+```
+
+### 返回 when 表达式
+ 
+```kotlin
+fun transform(color: String): Int {
+    return when (color) {
+        "Red" -> 0
+        "Green" -> 1
+        "Blue" -> 2
+        else -> throw IllegalArgumentException("Invalid color param value")
+    }
+}
+```
+
+### “try/catch”表达式
+ 
+```kotlin
+fun test() {
+    val result = try {
+        count()
+    } catch (e: ArithmeticException) {
+        throw IllegalStateException(e)
+    }
+
+    // 使用 result
+}
+```
+### “if”表达式
+ 
+```kotlin
+fun foo(param: Int) {
+    val result = if (param == 1) {
+        "one"
+    } else if (param == 2) {
+        "two"
+    } else {
+        "three"
+    }
+}
+```
+
+## 编码规范
+
+### 命名风格
+
+默认使用Java的编码规范，比如：
+
+- 使用驼峰法命名（并避免命名含有下划线）
+- 类型名以大写字母开头
+- 方法和属性以小写字母开头
+- 使用 4 个空格缩进
+- 公有函数应撰写函数文档，这样这些文档才会出现在 Kotlin Doc 中
+
+
+
